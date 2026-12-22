@@ -1,0 +1,26 @@
+{
+  "name": "Ngoại V1 • Theo Khoa (Đã lọc CĐHA)",
+  "short_name": "Ngoại V1 Lọc",
+  "description": "Luyện thi Ngoại Cơ Sở Vòng 1 theo khoa — đã tách riêng CĐHA C10 thuần túy.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1120",
+  "theme_color": "#047857",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
